@@ -1,0 +1,14 @@
+C:\github\prg test till prov 1 del2\bin\Debug\net9.0\prg test till prov 1 del2.exe
+C:\github\prg test till prov 1 del2\bin\Debug\net9.0\prg test till prov 1 del2.deps.json
+C:\github\prg test till prov 1 del2\bin\Debug\net9.0\prg test till prov 1 del2.runtimeconfig.json
+C:\github\prg test till prov 1 del2\bin\Debug\net9.0\prg test till prov 1 del2.dll
+C:\github\prg test till prov 1 del2\bin\Debug\net9.0\prg test till prov 1 del2.pdb
+C:\github\prg test till prov 1 del2\obj\Debug\net9.0\prg test till prov 1 del2.GeneratedMSBuildEditorConfig.editorconfig
+C:\github\prg test till prov 1 del2\obj\Debug\net9.0\prg test till prov 1 del2.AssemblyInfoInputs.cache
+C:\github\prg test till prov 1 del2\obj\Debug\net9.0\prg test till prov 1 del2.AssemblyInfo.cs
+C:\github\prg test till prov 1 del2\obj\Debug\net9.0\prg test till prov 1 del2.csproj.CoreCompileInputs.cache
+C:\github\prg test till prov 1 del2\obj\Debug\net9.0\prg test till prov 1 del2.dll
+C:\github\prg test till prov 1 del2\obj\Debug\net9.0\refint\prg test till prov 1 del2.dll
+C:\github\prg test till prov 1 del2\obj\Debug\net9.0\prg test till prov 1 del2.pdb
+C:\github\prg test till prov 1 del2\obj\Debug\net9.0\prg test till prov 1 del2.genruntimeconfig.cache
+C:\github\prg test till prov 1 del2\obj\Debug\net9.0\ref\prg test till prov 1 del2.dll
